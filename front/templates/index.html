@@ -1,0 +1,67 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Главный экран — Веб-прототип</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <h1>Главный экран</h1>
+      <nav class="actions">
+        <button class="ghost">Настройки</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="single-screen" id="main-screen">
+    <!-- Пагинация: 3 страницы по 2 кнопки -->
+    <div class="pages" id="pages">
+      <div class="page" data-page="0">
+        <button class="big-block" data-action="alarm" aria-label="Будильник">
+          <img src="/static/icons/alarm.svg" alt="" aria-hidden="true">
+          <div class="bb-label">Будильник</div>
+        </button>
+        <button class="big-block" data-action="chat" aria-label="Чат GPT">
+          <img src="/static/icons/chat.svg" alt="" aria-hidden="true">
+          <div class="bb-label">Чат GPT</div>
+        </button>
+      </div>
+
+      <div class="page" data-page="1">
+        <button class="big-block" data-action="weather" aria-label="Погода">
+          <img src="/static/icons/weather.svg" alt="" aria-hidden="true">
+          <div class="bb-label">Погода</div>
+        </button>
+        <button class="big-block" data-action="time" aria-label="Время">
+          <img src="/static/icons/time.svg" alt="" aria-hidden="true">
+          <div class="bb-label">Время</div>
+        </button>
+      </div>
+
+      <div class="page" data-page="2">
+        <button class="big-block" data-action="feature1" aria-label="Функция 1">
+          <img src="/static/icons/feature1.svg" alt="" aria-hidden="true">
+          <div class="bb-label">Функция 1</div>
+        </button>
+        <button class="big-block" data-action="feature2" aria-label="Функция 2">
+          <img src="/static/icons/feature2.svg" alt="" aria-hidden="true">
+          <div class="bb-label">Функция 2</div>
+        </button>
+      </div>
+    </div>
+
+    <button class="pager-arrow left" id="pager-left" aria-label="Previous">‹</button>
+    <button class="pager-arrow right" id="pager-right" aria-label="Next">›</button>
+  </main>
+
+  <div id="toast-root" aria-live="polite"></div>
+  <div id="dots" class="dots bottom" aria-hidden="true"></div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
